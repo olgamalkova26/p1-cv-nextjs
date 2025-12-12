@@ -1,0 +1,108 @@
+{
+  "personalInfo": {
+    "name": "Olga Málková",
+    "email": "olgamalkova@centrum.cz",
+    "phone": "+420 728 782 275",
+    "website": "www.tropik.cz",
+    "photoSrc": "https://github.com/olgamalkova26/my-cv-assets/blob/main/images/profilovka.png?raw=true"
+  },
+  "jobs": [
+    {
+      "id": 1,
+      "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAMAAABC4vDmAAAAzFBMVEViAIv///9iAI3///3//f9bAIddAIr9/PxWAINjAImOZ6SjiLaRcqf8+Prw6vGSa6t0PJO2ocPfy+VjBodHAHSJWp26m8VWAH5NAHmWcaimk7Wqi7nz5/VcCnhgAJF8rlXl0+np3u6NaqFlG4RoR3VlRIF5tU50vUllM4RfFohqTn17uUV5v0R5u05mUXVkQ3ZnKJRuLI51TZaDUpxwQZDJvNPVx9rOstXc0t7Su9mBWpS8qMPCpcuPdqNNAGw3AGwvAFlcJ4GCSqCuhrzrB0mMAAAEZ0lEQVR4nO2XDXfaNhSG9YGMRDCBGJCJgWCcJXhdujh8hUCaZvz//7RXxjSszclWj3Y5Z/c5ibGFLD2+upIMYwRBEARBEARBEARBEARBEARBEARBEARBEMT7RfzXAq8gzBBa5njtCSPy5zTC4K/kIyeXl5fHc3IyeES4CA8NJ+WkzC9X11eDI0oJNZlMUpwMrq5vfi33uObyw283wXc9kBBvVg9iv3GqmAhuPlx/LBep4e8XNxeDo0o1ZAVSw8HFzdXHYSkpEaRJYoJiFnrgzR6Fp7RWnvdVsSsQuzY8SPmQMsMkSYJyk1ux2yxjLM2yTNvJ3XR61/QUcjVN02DfNUKj0jRBXZvOaifb7fgu025uGdyb6nQ2xW2Z9pBAJstuIdVLskRktxkLyjixYDqK41T34v7Z3bxf4Zw3FrWQhcv70Vk4VIVVuBndr6yw23ufO2TcssNA6FUc16NFAyV+vG5qpjr9OK5yiWPXouFOOSmvhjaYPkFHVcl3PfJFono4OdFF8NWkyvm5TmL3Zf4vef9Bi3Yfd+3KcKjUtapxKWVeMG/jUFclpXxeNZCquJbi+Xzho82VsSMp42wvteaycZuOXG/3y9Z6lEd0psI4t+kv5vMYn9Wa7eQFEOSrQVVW6t7bk+JvpCSkziZIYj3Y4GEf1QzNRzqvM5xhgKKnFWIwfw6VUjpZOb007EPBj0KtlHV1+qEehJ+QU+O2taaQKmGVSwW51Mgq4/addl/ytQ7PEIwwr6O76HqQQHvRdteoZTcIx52T4mPkPLJeP8I508yoBsfsww5zBClZnRYJoDecn4VBBznd0gE6zHDWDSMMIUJZ4MyXTzgsrOsV/02EqhNg72vI6qmbwLnU9xsdSvGGLZ5Jt5yUsAuUPTMlFALVaOoljq0X7jEFP0PqfJ/LzYZ0UmwnxY4k1TaHUswkGKGWNuwZvbVCvcLE4i8g8eInDF8hJXZSiJA6rlQRKdvNpZieIzapsBFWoWfjrg6l3Px7+hIppM4+Uj9Wyrgs2VjrAqWFG7543PvCeDzufHoZvp8lxWwLs+4ZX/kzzw2qjBO1J6w/PnbaP19KGDfl11ggW06xiQFbt1HqFgDMRc57/0Dq3y0Jr0SKqXPOqxUEyq1fbSzaMtJu7bRh5EvZT8IfJyWrgcI69UqkhkksZQUrqVuHPKQYRnJ9fnK+cSt5paPCbxOdfbUklNpmTB4pdbgkvESK6R6i40/zN1PhPfj5drujEmnxbaTwxumkaigMINUrtyGrU2yukMK0L6QE8puP2rs4WmTUMtz9KAm8bN3YrwbzmTJ5zh1EijspDB+yzb0Ol39LMFkURcr7I9pudREpNe1Gp0Vr3jSKMrH/0cR08yHaLDfd+kxhdwvUNoqmXiF1G0XdzFVDYRMfARpulpPCEGm3i+K4H33h3nh3F8Kd/6W2p3WIr4uXX9zlHTakXKkubtldvyve4y9vgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiAIgiD+f/wJYatfQrb8cscAAAAASUVORK5CYII=",
+      "title": "Quality Assurance – Inventi",
+      "period": "2022 – současnost",
+      "description": "Práce pro různé firmy v oblasti testingu. Testování karavanů, webové aplikace. Práce pro energetickou společnost, pojišťovnu, automobilku. ",
+      "skills": [
+        "Linux",
+        "Postman",
+        "JavaScript",
+        "DB",
+        "Node.js",
+        "PHP",
+        "Git",
+        "GitHub",
+        "Gitlab",
+        "VSCode"
+      ]
+    },
+    {
+      "id": 2,
+      "icon": "data:image/png;base64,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",
+      "title": "Delivery Engineer – Eurosoftware",
+      "period": "2014 – 2022 ",
+      "description": "Instalace firemního softwaru na produkčním prostředí zákaznika. Support zákazníka, příprave prostředí pro testování. ",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "SAP",
+        "Netviewer",
+        "Tomcat",
+        "DB",
+        "AWS",
+        "GitHub",
+        "Gitlab",
+        "VSCode"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Order Cards",
+      "img": "https://images.unsplash.com/photo-1736901217559-70e403fcb98f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687",
+      "tags": ["HTML", "CSS", "JavaScript"],
+      "description": "Jednoduchá aplikace napojená na API fakestoru, která si načte zboží a přepočítává kurzy měn podle aktuálního kurzu čnb. ",
+      "url": "https://order-card-javascript.netlify.app/"
+    },
+    {
+      "id": 2,
+      "title": "Evidence docházky",
+      "img": "https://plus.unsplash.com/premium_photo-1661506766784-c99954e6592f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1169",
+      "tags": ["HTML", "CSS", "JavaScript"],
+      "description": "Takovej pokus o vibecoding, ale zase se to používá v jedné firmě na vyplnění docházky. ",
+      "url": "https://dochazka-mzas.netlify.app/"
+    },
+    {
+      "id": 3,
+      "title": "Netflix app",
+      "img": "https://images.unsplash.com/photo-1643208589889-0735ad7218f0?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1169",
+      "tags": ["React", "API", "Node.js"],
+      "description": "První pokus o programování v Reactu.",
+      "url": "https://github.com/olgamalkova26/netflix-app"
+    }
+  ],
+  "metadata": {
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "PHP",
+      "Git",
+      "GitHub",
+      "Gitlab",
+      "VSCode"
+    ]
+  },
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/olgamalkova26"
+    },
+    {
+      "label": "Gitlab",
+      "url": "https://gitlab.com/olgamalkova26"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/olga-m-b65ab013a/"
+    },
+    {
+      "label": "Portfolio",
+      "url": "https://nenizatim.cz"
+    }
+  ]
+}
